@@ -61,6 +61,10 @@ The status applies to **Online Marketing Service (OMS IT)** as an organization. 
 
 See [`OPENAI_SELECT_PARTNER.md`](./OPENAI_SELECT_PARTNER.md) and [`EVIDENCE_INDEX.md`](./EVIDENCE_INDEX.md) for the structured record.
 
+## External media coverage
+
+- [Times Today BD — ওপেনএআইয়ের ‘সিলেক্ট পার্টনার’ মর্যাদা পাওয়ার তথ্য জানাল ওএমএস আইটি](https://timestodaybd.com/corporate/206bfe51f7b6) — third-party media reference reporting OMS IT's announcement of its OpenAI Select Partner status. This is media coverage of the organization's announcement, not an OpenAI-issued verification or public Partner Locator entry. The headline was identified in public search; the full article has not been independently reviewed.
+
 ## Partner Locator clarification
 
 OpenAI Partner Marketing informed OMS IT that the public Partner Locator is reserved for **Advanced** and **Elite** partners as a tier benefit and that new **Select** partners are not automatically listed.
