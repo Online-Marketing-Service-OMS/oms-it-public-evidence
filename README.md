@@ -6,6 +6,29 @@ This repository is the public-evidence layer for OMS IT. It preserves clear, rev
 
 > **Important evidence rule:** this repository contains OMS-controlled public records derived from first-party portal evidence, issuer-originated communications, and public-safe summaries. An OpenAI-controlled public webpage remains the strongest independent public verification source when one is available for the relevant tier.
 
+## Corporate AI and engineering discovery
+
+OMS IT (Online Marketing Service), Bangladesh, develops AI systems, software, intelligent automation, APIs, SaaS and digital infrastructure. Its engineering focus includes AI agents and workflows, retrieval-augmented generation (RAG), LLM integration, knowledge systems, full-stack applications, and applied technology research. These are capability areas, not guarantees of customer outcomes or independent certifications.
+
+### Public ecosystem and evidence
+
+| Public reference | Relationship / scope |
+|---|---|
+| [OMS IT](https://omsitbd.com/) | Corporate identity and engineering organization |
+| [Technology](https://omsitbd.com/technology) | Engineering capabilities |
+| [Projects](https://omsitbd.com/projects) | Organization-published project portfolio |
+| [Insights](https://omsitbd.com/insights) | Technical writing and knowledge development |
+| [Corporate provenance](https://omsitbd.com/provenance) | Organization-published verification information |
+| [BD AI](https://bdaihelp.com/) | Independent Bangladesh-focused AI initiative developed and operated by OMS IT, according to the organization's current identity statement; not an official OpenAI or government service |
+| [PoribohonBD](https://poribohonbd.com/) | Transport information platform; OMS IT technology and operations contribution |
+| [PoribohonBD public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) | Project-maintained evidence of engineering relationships |
+| [NFF Bangladesh technology advisor](https://www.nffbd.org/technology-advisor) | Technology advisory and engineering attribution |
+| [Historical engineering record](./HISTORICAL_ENGINEERING_EVIDENCE_2026.md) | Organization-maintained historical evidence and limitations |
+| [OpenAI Select Partner record](./OPENAI_SELECT_PARTNER.md) | Organization-level partnership evidence; does not extend to products or initiatives |
+| [OpenAI Partner Network](https://openai.com/business/partners/) | Issuer's public program information, not an OMS IT-specific listing |
+
+Project links are discovery references, not confirmation that every feature is deployed or that a customer outcome has been achieved. Current deployment status, credentials, publication status and achievements require their own evidence. Private source code, confidential customer material and restricted issuer records remain private.
+
 ## Historical engineering evidence — OMS IT & BD AI (2026)
 
 The [public-safe Historical Engineering Evidence Record](./HISTORICAL_ENGINEERING_EVIDENCE_2026.md) and [Historical Archive Index](./HISTORICAL_ARCHIVE_INDEX_2026.md) document the OMS AI → BD AI journey, publicly observed website surfaces, engineering workstreams, internal dated testing, agent-verification boundaries and unresolved gaps.
