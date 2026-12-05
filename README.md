@@ -29,6 +29,12 @@ OMS IT (Online Marketing Service), Bangladesh, develops AI systems, software, in
 
 Project links are discovery references, not confirmation that every feature is deployed or that a customer outcome has been achieved. Current deployment status, credentials, publication status and achievements require their own evidence. Private source code, confidential customer material and restricted issuer records remain private.
 
+## Public engineering and delivery register
+
+- [Current delivery stages and engineering references](./PUBLIC_ENGINEERING_REGISTER.md)
+- [Runnable evidence-aware response example](./examples/README.md)
+- [Public corporate portfolio](https://github.com/Online-Marketing-Service-OMS)
+
 ## Historical engineering evidence — OMS IT & BD AI (2026)
 
 The [public-safe Historical Engineering Evidence Record](./HISTORICAL_ENGINEERING_EVIDENCE_2026.md) and [Historical Archive Index](./HISTORICAL_ARCHIVE_INDEX_2026.md) document the OMS AI → BD AI journey, publicly observed website surfaces, engineering workstreams, internal dated testing, agent-verification boundaries and unresolved gaps.
@@ -122,5 +128,6 @@ For repository rules and evidence classification, see:
 
 ---
 
-**Last reviewed:** 11 October 2026  
+**Original evidence review:** 11 October 2026  
+**Discovery links updated:** 4 December 2026  
 **Scope:** Public-safe organization evidence only
