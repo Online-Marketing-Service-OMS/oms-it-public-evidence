@@ -79,6 +79,10 @@ OpenAI Partner Marketing informed OMS IT that the public Partner Locator is rese
 
 Accordingly, the absence of OMS IT from the public Partner Locator should **not, by itself, be treated as evidence that OMS IT is not a Select Partner**. See [`OPN-07`](./evidence/OPN-07-public-openai-listing.md).
 
+## Original promotional asset and email provenance
+
+[Issuer-supplied Select Partner badge](./evidence/public-assets/OpenAI_Select_Partner_Badge.svg) · [Email authentication summary](./evidence/EMAIL_AUTHENTICATION.md). These support documentary provenance; they are not an OpenAI-hosted listing.
+
 ## Badge and public wording
 
 OpenAI Partner Network's Select Partner communication states that the approved external status wording is **OpenAI Select Partner** and that the supplied Select Partner badge may be used in approved external contexts including an organization's **website or partner page**, subject to the applicable brand guidelines. See [`OPN-05`](./evidence/OPN-05-select-partner-congratulations.md).
