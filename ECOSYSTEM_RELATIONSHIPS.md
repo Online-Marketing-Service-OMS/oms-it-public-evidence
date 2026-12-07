@@ -31,3 +31,7 @@ This summary reflects the issuer communication retained by OMS IT. It is not app
 - [Corporate identity](./ORGANIZATION.md)
 
 No private correspondence, account identifiers beyond published corporate references, private implementation code or confidential portal information is reproduced here.
+
+## Learning and engineering milestones
+
+See [learning and engineering milestones](./LEARNING_AND_ENGINEERING_MILESTONES.md) for the historical Academy, practitioner learning, passed exercise and OMS Nexus architecture records.
