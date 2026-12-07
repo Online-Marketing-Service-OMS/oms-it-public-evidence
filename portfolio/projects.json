@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "publisher": "OMS IT (Online Marketing Service)",
+  "website": "https://omsitbd.com/",
+  "reviewed_on": "2026-12-07",
+  "scope": "Organization-maintained discovery catalog; development labels are not live deployment, customer acceptance, or independent verification. No private code or confidential project details.",
+  "projects": [
+    {
+      "name": "OMS IT Corporate Platform",
+      "category": "Corporate technology",
+      "description": "Corporate identity, technology services, portfolio and evidence",
+      "status": "source_updates_merged",
+      "public_reference": "https://omsitbd.com/"
+    },
+    {
+      "name": "BD AI — Bangladesh AI Help Desk & Mission",
+      "category": "AI knowledge and literacy",
+      "description": "Independent AI-assisted information and learning initiative",
+      "status": "ongoing_engineering",
+      "public_reference": "https://bdaihelp.com/"
+    },
+    {
+      "name": "PoribohonBD",
+      "category": "Transport technology",
+      "description": "Transport information and journey discovery",
+      "status": "public_reference",
+      "public_reference": "https://poribohonbd.com/"
+    },
+    {
+      "name": "CitizenBD",
+      "category": "Citizen-service technology",
+      "description": "Citizen information and service navigation; independent of government authorities",
+      "status": "ongoing_engineering",
+      "public_reference": "https://citizenbd.net/"
+    },
+    {
+      "name": "OMS Nexus",
+      "category": "Digital platform engineering",
+      "description": "AI and software ecosystem",
+      "status": "ongoing_engineering",
+      "public_reference": "https://omsnexus.app/"
+    },
+    {
+      "name": "SAHAY",
+      "category": "Digital assistance platform",
+      "description": "Application and backend integration engineering",
+      "status": "ongoing_engineering"
+    },
+    {
+      "name": "OMS API & SaaS Marketplace",
+      "category": "Developer infrastructure",
+      "description": "API catalog, software services and subscription platform development",
+      "status": "ongoing_engineering"
+    },
+    {
+      "name": "KHELA999",
+      "category": "Customer web application",
+      "description": "Mobile-first application and administration workflows",
+      "status": "ongoing_engineering"
+    },
+    {
+      "name": "Institute of AI Technology (IAT)",
+      "category": "Professional education",
+      "description": "Practical AI upskilling initiative of OMS IT",
+      "status": "launch_preparation",
+      "public_reference": "https://omsitbd.com/iat"
+    },
+    {
+      "name": "OMS IT AI Book Series",
+      "category": "Technical publishing",
+      "description": "AI education and technical learning materials",
+      "status": "editorial_development"
+    },
+    {
+      "name": "Nexus Remote",
+      "category": "Device-control interface",
+      "description": "Universal remote application research and development",
+      "status": "development_project"
+    },
+    {
+      "name": "BoroBazar",
+      "category": "E-commerce",
+      "description": "Online commerce and administration platform development",
+      "status": "development_project"
+    },
+    {
+      "name": "Beauty AI",
+      "category": "Applied AI",
+      "description": "Beauty-oriented application interface and analysis workflow development",
+      "status": "development_project"
+    },
+    {
+      "name": "OMS Search Intelligence Platform",
+      "category": "Search and information engineering",
+      "description": "Search intelligence research and development",
+      "status": "research_and_development"
+    },
+    {
+      "name": "Secondary Learning Game",
+      "category": "Educational technology",
+      "description": "Game-based secondary learning and assessment concept",
+      "status": "development_project"
+    },
+    {
+      "name": "Nexora Financial OS",
+      "category": "Financial technology research",
+      "description": "Financial software architecture and integration research",
+      "status": "research_and_development"
+    }
+  ]
+}
