@@ -71,7 +71,7 @@ See [`OPENAI_SELECT_PARTNER.md`](./OPENAI_SELECT_PARTNER.md) and [`EVIDENCE_INDE
 
 ## External media coverage
 
-- [Times Today BD — ওপেনএআইয়ের ‘সিলেক্ট পার্টনার’ মর্যাদা পাওয়ার তথ্য জানাল ওএমএস আইটি](https://timestodaybd.com/corporate/206bfe51f7b6) — third-party media reference reporting OMS IT's announcement of its OpenAI Select Partner status. This is media coverage of the organization's announcement, not an OpenAI-issued verification or public Partner Locator entry. The headline was identified in public search; the full article has not been independently reviewed.
+- [Times Today BD — ওপেনএআইয়ের ‘সিলেক্ট পার্টনার’ মর্যাদা পাওয়ার তথ্য জানাল ওএমএস আইটি](https://timestodaybd.com/corporate/206bfe51f7b6) — third-party media reference reporting OMS IT's announcement of its OpenAI Select Partner status. This is media coverage of the organization's announcement, not an OpenAI-issued verification or public Partner Locator entry. Published 9 October 2026 at 7:56 PM; byline: Times Today Desk. Full article retrieved and reviewed on 7 December 2026. The publisher explicitly states that the specific tier could not be independently confirmed through OpenAI's public partner list. The article also describes OMS IT's founding history, founder, learning activities, BD AI and PoribohonBD. Historical badge counts in the article are dated reports, not current totals.
 
 ## Partner Locator clarification
 
