@@ -29,6 +29,10 @@ OMS IT (Online Marketing Service), Bangladesh, develops AI systems, software, in
 
 Project links are discovery references, not confirmation that every feature is deployed or that a customer outcome has been achieved. Current deployment status, credentials, publication status and achievements require their own evidence. Private source code, confidential customer material and restricted issuer records remain private.
 
+## Organizational relationships and education history
+
+See [OMS IT ecosystem relationships](./ECOSYSTEM_RELATIONSHIPS.md) for founder identity, BD AI historical provenance, IAT and the November 2026 education communication summary.
+
 ## Public project portfolio
 
 See the [public engineering portfolio](./portfolio/README.md) for project scope, industry, public references and documented milestone boundaries. Production source code remains private.
