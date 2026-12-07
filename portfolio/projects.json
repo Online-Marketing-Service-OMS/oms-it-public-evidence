@@ -13,11 +13,36 @@
       "public_reference": "https://omsitbd.com/"
     },
     {
+      "name": "Institute of AI Technology (IAT)",
+      "category": "Professional education",
+      "description": "Institute of AI Technology (IAT) — Learn AI. Go Beyond. An educational initiative of OMS IT focused on practical AI upskilling and reskilling for working professionals; planned January 2027 launch.",
+      "status": "launch_preparation",
+      "public_reference": "https://omsitbd.com/iat"
+    },
+    {
       "name": "BD AI — Bangladesh AI Help Desk & Mission",
       "category": "AI knowledge and literacy",
       "description": "Independent AI-assisted information and learning initiative",
       "status": "ongoing_engineering",
       "public_reference": "https://bdaihelp.com/"
+    },
+    {
+      "name": "OMS API & SaaS Marketplace",
+      "category": "Developer infrastructure",
+      "description": "API catalog, software services and subscription platform development",
+      "status": "ongoing_engineering"
+    },
+    {
+      "name": "Desher Alo — Bangla News Portal",
+      "category": "Digital media and publishing",
+      "description": "Bangla news publishing platform engineering and editorial workflow development",
+      "status": "development_project"
+    },
+    {
+      "name": "Desher Alo AI Media OS",
+      "category": "Media automation",
+      "description": "AI-assisted newsroom and digital media operations platform engineering",
+      "status": "development_project"
     },
     {
       "name": "PoribohonBD",
@@ -45,25 +70,6 @@
       "category": "Digital assistance platform",
       "description": "Application and backend integration engineering",
       "status": "ongoing_engineering"
-    },
-    {
-      "name": "OMS API & SaaS Marketplace",
-      "category": "Developer infrastructure",
-      "description": "API catalog, software services and subscription platform development",
-      "status": "ongoing_engineering"
-    },
-    {
-      "name": "KHELA999",
-      "category": "Customer web application",
-      "description": "Mobile-first application and administration workflows",
-      "status": "ongoing_engineering"
-    },
-    {
-      "name": "Institute of AI Technology (IAT)",
-      "category": "Professional education",
-      "description": "Practical AI upskilling initiative of OMS IT",
-      "status": "launch_preparation",
-      "public_reference": "https://omsitbd.com/iat"
     },
     {
       "name": "OMS IT AI Book Series",
@@ -106,6 +112,25 @@
       "category": "Financial technology research",
       "description": "Financial software architecture and integration research",
       "status": "research_and_development"
+    },
+    {
+      "name": "BanglaMail AI",
+      "category": "Communication software",
+      "description": "Digital communication and email platform engineering",
+      "status": "development_project"
+    },
+    {
+      "name": "OMS CommerceOS",
+      "category": "Business software",
+      "description": "Commerce operations and business management platform engineering",
+      "status": "development_project"
+    },
+    {
+      "name": "TypingMasterBD",
+      "category": "Digital publishing",
+      "description": "Web publishing, content management and search discovery",
+      "status": "public_reference",
+      "public_reference": "https://typingmasterbd.com/"
     }
   ]
 }
