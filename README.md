@@ -100,10 +100,20 @@ OMS IT uses the following evidence hierarchy for public claims:
 
 This ordering is intentional: self-published claims are never presented as stronger than a source controlled by the issuing organization.
 
+## Due diligence and issuer verification
+
+The original 6 October 2026 validation letter is retained by OMS IT and carries an issuer confidentiality marking. The original 30 September 2026 confirmation email and issuer-provided promotional badge files are also retained. Request a permitted verification method through the corporate contact below; the public summaries are not an independent issuer directory. OMS IT will not remove confidentiality markings or publish private portal credentials.
+
 ## Organization identity
 
 - **Organization:** Online Marketing Service (OMS IT™)
 - **Public name:** OMS IT
+- **Founder & CEO:** [MD Mahadi Hassan](https://omsitbd.com/identity)
+- **Organization-published founding year:** 2016
+- **Office (published corporate contact):** Rampura Mohanogor Project, Road-05, House-74, Block-C, Dhaka-1219, Bangladesh
+- **Phone:** +8801977400400 / +8801946700700
+- **Public corporate GitHub:** https://github.com/Online-Marketing-Service-OMS
+- **Engineering GitHub:** https://github.com/oms-organization (private implementation repositories remain private)
 - **Base:** Dhaka, Bangladesh
 - **Official website:** https://omsitbd.com
 - **Technology:** https://omsitbd.com/technology
@@ -122,5 +132,5 @@ For repository rules and evidence classification, see:
 
 ---
 
-**Last reviewed:** 11 October 2026  
+**Last reviewed:** 7 December 2026  
 **Scope:** Public-safe organization evidence only
