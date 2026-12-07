@@ -1,35 +1,31 @@
 # OMS IT — Public engineering portfolio
 
-Reviewed 7 December 2026. This catalog describes organization-published project scope and dated engineering milestones, not independent customer acceptance or a guarantee of production readiness. Private implementation repositories remain private.
+Reviewed 7 December 2026. Selected public-safe project directory. Project stages are organization-maintained descriptions, not proof of commercial acceptance, full deployment or independent endorsement. Private implementation repositories remain private.
 
-| Project | Industry and problem | Solution and engineering scope | Documented milestone / limitation | Public reference |
+| Project | Category | Engineering scope | Documented stage | Public reference |
 |---|---|---|---|---|
-| OMS IT | Corporate technology discovery | React, TypeScript and TanStack Start corporate platform; identity, portfolio, metadata and public evidence | Corporate source changes merged in December 2026; production publication not confirmed | [Website](https://omsitbd.com/) |
-| BD AI | Bangladesh-focused AI literacy and information access | Independent AI help and knowledge initiative developed and operated by OMS IT | Operator identity documentation updated; latest deployment and full feature acceptance not established | [Website](https://bdaihelp.com/) |
-| PoribohonBD | Transport information and journey planning | Transport information platform; source attribution and public evidence documentation | Public project evidence exists; current feature-by-feature release acceptance not established | [Website](https://poribohonbd.com/) · [Evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
-| CitizenBD | Citizen-service discovery | Service navigation and guidance; web application and database integration | Engineering and deployment work ongoing; final acceptance not established. Not a government authority. | [Website](https://citizenbd.net/) |
-| OMS Nexus | AI and digital platform engineering | Platform engineering and workflow development | Active development; complete delivery not established | [Website](https://omsnexus.app/) |
-| Institute of AI Technology (IAT) | Professional AI education | OMS IT educational initiative; practical AI upskilling and course development | Launch preparation; not a claim of accreditation or operational completion | [Corporate reference](https://omsitbd.com/iat) |
+| OMS IT Corporate Platform | Corporate technology | Corporate identity, technology services, portfolio and evidence | source updates merged | [Public reference](https://omsitbd.com/) |
+| Institute of AI Technology (IAT) | Professional education | Institute of AI Technology (IAT) — Learn AI. Go Beyond. An educational initiative of OMS IT focused on practical AI upskilling and reskilling for working professionals; planned January 2027 launch. | launch preparation | [Public reference](https://omsitbd.com/iat) |
+| BD AI — Bangladesh AI Help Desk & Mission | AI knowledge and literacy | Independent AI-assisted information and learning initiative | ongoing engineering | [Public reference](https://bdaihelp.com/) |
+| OMS API & SaaS Marketplace | Developer infrastructure | API catalog, software services and subscription platform development | ongoing engineering | — |
+| Desher Alo — Bangla News Portal | Digital media and publishing | Bangla news publishing platform engineering and editorial workflow development | development project | — |
+| Desher Alo AI Media OS | Media automation | AI-assisted newsroom and digital media operations platform engineering | development project | — |
+| PoribohonBD | Transport technology | Transport information and journey discovery | public reference | [Public reference](https://poribohonbd.com/) |
+| CitizenBD | Citizen-service technology | Citizen information and service navigation; independent of government authorities | ongoing engineering | [Public reference](https://citizenbd.net/) |
+| OMS Nexus | Digital platform engineering | AI and software ecosystem | ongoing engineering | [Public reference](https://omsnexus.app/) |
+| SAHAY | Digital assistance platform | Application and backend integration engineering | ongoing engineering | — |
+| OMS IT AI Book Series | Technical publishing | AI education and technical learning materials | editorial development | — |
+| Nexus Remote | Device-control interface | Universal remote application research and development | development project | — |
+| BoroBazar | E-commerce | Online commerce and administration platform development | development project | — |
+| Beauty AI | Applied AI | Beauty-oriented application interface and analysis workflow development | development project | — |
+| OMS Search Intelligence Platform | Search and information engineering | Search intelligence research and development | research and development | — |
+| Secondary Learning Game | Educational technology | Game-based secondary learning and assessment concept | development project | — |
+| Nexora Financial OS | Financial technology research | Financial software architecture and integration research | research and development | — |
+| BanglaMail AI | Communication software | Digital communication and email platform engineering | development project | — |
+| OMS CommerceOS | Business software | Commerce operations and business management platform engineering | development project | — |
+| TypingMasterBD | Digital publishing | Web publishing, content management and search discovery | public reference | [Public reference](https://typingmasterbd.com/) |
 
-
-## Extended project directory
-
-The following additional workstreams are listed at a public-safe headline level. A development label does not establish current production availability or completed delivery. No private repositories are linked.
-
-| Project | Category | Scope | Stage |
-|---|---|---|---|
-| SAHAY | Digital assistance platform | Application and backend integration engineering | ongoing engineering |
-| OMS API & SaaS Marketplace | Developer infrastructure | API catalog, software services and subscription platform development | ongoing engineering |
-| KHELA999 | Customer web application | Mobile-first application and administration workflows | ongoing engineering |
-| OMS IT AI Book Series | Technical publishing | AI education and technical learning materials | editorial development |
-| Nexus Remote | Device-control interface | Universal remote application research and development | development project |
-| BoroBazar | E-commerce | Online commerce and administration platform development | development project |
-| Beauty AI | Applied AI | Beauty-oriented application interface and analysis workflow development | development project |
-| OMS Search Intelligence Platform | Search and information engineering | Search intelligence research and development | research and development |
-| Secondary Learning Game | Educational technology | Game-based secondary learning and assessment concept | development project |
-| Nexora Financial OS | Financial technology research | Financial software architecture and integration research | research and development |
-
-[Machine-readable project catalog (JSON)](./projects.json) — maintained by OMS IT for public discovery and downstream integrations. No automatic indexing or external integration is implied.
+[Machine-readable project catalog (JSON)](./projects.json)
 
 ## Evidence and publication boundary
 
