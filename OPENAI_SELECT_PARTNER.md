@@ -2,7 +2,7 @@
 
 ## Claim
 
-**Online Marketing Service (OMS IT™) holds organization-level OpenAI Select Partner status in the OpenAI Partner Network.**
+**Online Marketing Service (OMS IT) is a Select Partner in the OpenAI Partner Network.**
 
 ## Organization covered by the status
 
@@ -10,10 +10,7 @@
 - **Public brand:** OMS IT™
 - **Country:** Bangladesh
 - **Tier:** Select
-- **OMS-recorded Partner ID:** **OPN-W6K9**
 - **Scope:** Organization-level partner status
-
-The Partner ID above is published as an OMS organization reference. It is not a substitute for an OpenAI-hosted public Partner Locator profile.
 
 ## Evidence supplied and reviewed for this record
 
@@ -25,7 +22,7 @@ The same letter limits the scope of that confirmation to current program members
 
 ### OPN-02 — Partner Portal: Agreements
 
-A screenshot of `partners.openai.com/agreement` shows:
+A privately retained authenticated record documents:
 
 - organization name: **Online Marketing Service (OMS)**;
 - organization status label: **Select Partner**;
@@ -33,7 +30,7 @@ A screenshot of `partners.openai.com/agreement` shows:
 
 ### OPN-03 — Partner Portal: Onboarding
 
-A screenshot of `partners.openai.com/partner-onboarding` shows:
+A privately retained authenticated record documents:
 
 - organization name: **Online Marketing Service (OMS)**;
 - status label: **Select Partner**;
@@ -42,7 +39,7 @@ A screenshot of `partners.openai.com/partner-onboarding` shows:
 
 ### OPN-04 — Partner Portal: Learning programs and badges
 
-A screenshot of `partners.openai.com/learning-programs` shows:
+A privately retained authenticated record documents:
 
 - organization name: **Online Marketing Service (OMS)**;
 - status label: **Select Partner**;
@@ -97,6 +94,8 @@ No such product-level or project-level OpenAI approval, certification, sponsorsh
 This repository is controlled by OMS IT and therefore functions as a **public evidence record**, not as an OpenAI-controlled directory.
 
 OpenAI Partner Marketing has separately clarified that new Select partners are not automatically included in the public Partner Locator. If OMS IT later becomes eligible for and receives an OpenAI-hosted public partner profile, that OpenAI-controlled page should be treated as the strongest independent public verification source.
+
+For formal verification, use [OMS IT’s official contact page](https://omsitbd.com/contact). The original validation letter and authenticated records are retained privately.
 
 ---
 
