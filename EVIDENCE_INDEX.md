@@ -7,21 +7,19 @@ This index separates **source evidence**, **public-safe records**, **organizatio
 | ID | Source | Date | Supports | Public record |
 |---|---|---:|---|---|
 | OPN-01 | Partner Validation Letter | 2026-10-06 | OMS is an active OpenAI Partner Network member at Select tier | [`evidence/OPN-01-validation-letter.md`](./evidence/OPN-01-validation-letter.md) |
-| OPN-02 | `partners.openai.com/agreement` screenshot | 2026 | OMS organization identity + Select Partner portal status | [`evidence/OPN-02-partner-portal-agreements.md`](./evidence/OPN-02-partner-portal-agreements.md) |
-| OPN-03 | `partners.openai.com/partner-onboarding` screenshot | 2026 | OMS Select Partner status + onboarding completion | [`evidence/OPN-03-onboarding-complete.md`](./evidence/OPN-03-onboarding-complete.md) |
-| OPN-04 | `partners.openai.com/learning-programs` screenshot | 2026 | OMS Select Partner portal header + organization badge tracking | [`evidence/OPN-04-learning-badges.md`](./evidence/OPN-04-learning-badges.md) |
+| OPN-02 | Authenticated record (private) | 2026 | OMS organization identity + Select Partner portal status | [`evidence/OPN-02-partner-portal-agreements.md`](./evidence/OPN-02-partner-portal-agreements.md) |
+| OPN-03 | Authenticated record (private) | 2026 | OMS Select Partner status + onboarding completion | [`evidence/OPN-03-onboarding-complete.md`](./evidence/OPN-03-onboarding-complete.md) |
+| OPN-04 | Authenticated record (private) | 2026 | OMS Select Partner portal header + organization badge tracking | [`evidence/OPN-04-learning-badges.md`](./evidence/OPN-04-learning-badges.md) |
 | OPN-05 | OpenAI Partner Network Select Partner communication | 2026-09-30 | OMS earned Select Partner status; approved external wording; badge permitted on website/partner page | [`evidence/OPN-05-select-partner-congratulations.md`](./evidence/OPN-05-select-partner-congratulations.md) |
 | OPN-06 | OpenAI Partner Marketing press-release approval | 2026-10-05 | Specific OMS IT Select Partner press-release copy reviewed and approved as-is | [`evidence/OPN-06-partner-marketing-approval.md`](./evidence/OPN-06-partner-marketing-approval.md) |
 | OPN-07 | OpenAI Partner Marketing Partner Locator clarification | 2026-10-05 | New Select partners are not automatically listed in the public Partner Locator | [`evidence/OPN-07-public-openai-listing.md`](./evidence/OPN-07-public-openai-listing.md) |
 | OPN-08 | OpenAI Partner Network onboarding-completion email | 2026-09-30 | OMS completed onboarding and received active Partner Network access | [`evidence/OPN-08-onboarding-welcome-email.md`](./evidence/OPN-08-onboarding-welcome-email.md) |
 
-## Partner identifier
-
-OMS IT records its OpenAI Partner Network Partner ID as **OPN-W6K9**. This identifier is used as an organization reference in OMS-controlled public documentation. It should not be confused with an OpenAI-hosted public Partner Locator profile.
-
 ## Important Partner Locator clarification
 
 OpenAI Partner Marketing advised OMS IT that the public Partner Locator is a benefit reserved for **Advanced** and **Elite** partners and that new **Select** partners are not automatically listed. Therefore, absence from the public Locator is not, by itself, evidence that OMS IT lacks Select Partner status. See OPN-07.
+
+For formal verification, use [OMS IT’s official contact page](https://omsitbd.com/contact). Issuer records requiring sign-in or permission are not public verification links.
 
 ## Source integrity
 
@@ -33,7 +31,7 @@ For file-based evidence supplied for review, structured records may preserve a S
 Official public webpage, directory, profile, or public record controlled by the issuing organization.
 
 ### Class B — Issuer-controlled authenticated evidence
-Authenticated first-party portal records, such as `partners.openai.com`.
+Authenticated first-party portal records, such as authenticated partner records.
 
 ### Class C — Issuer-originated documentary evidence
 Letters, emails, notices, or approved communications received from the issuing organization.

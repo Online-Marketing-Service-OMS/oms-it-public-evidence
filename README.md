@@ -49,7 +49,6 @@ This is an **organization-maintained historical record**, not an independent end
 
 - **Organization:** Online Marketing Service (OMS IT™)
 - **Tier:** Select
-- **OMS-recorded Partner ID:** **OPN-W6K9**
 - **Scope:** Organization-level status
 
 The status applies to **Online Marketing Service (OMS IT)** as an organization. It does **not** by itself mean that OpenAI has individually approved, certified, endorsed, sponsored, authorized, or guaranteed any OMS IT product, BD AI, OMS Nexus, customer project, application, course, publication, website, or service.
@@ -59,7 +58,7 @@ The status applies to **Online Marketing Service (OMS IT)** as an organization. 
 | Ref | Evidence | What it shows | Evidence class |
 |---|---|---|---|
 | OPN-01 | Partner Validation Letter — 6 Oct 2026 | Online Marketing Service (OMS) is stated as an active OpenAI Partner Network member at the **Select** tier | Issuer-originated documentary evidence |
-| OPN-02 | OpenAI Partner Portal — Agreements page | `partners.openai.com` shows **Online Marketing Service (OMS)** and **Select Partner** | First-party authenticated portal evidence |
+| OPN-02 | OpenAI Partner Portal — Agreements page | authenticated partner records show **Online Marketing Service (OMS)** and **Select Partner** | First-party authenticated portal evidence |
 | OPN-03 | OpenAI Partner Portal — Onboarding page | Organization header shows **Select Partner** and onboarding shows **All steps completed** | First-party authenticated portal evidence |
 | OPN-04 | OpenAI Partner Portal — Learning programs and badges | Organization header shows **Select Partner** and organization badge tracking | First-party authenticated portal evidence |
 | OPN-05 | OpenAI Partner Network Select Partner communication — 30 Sep 2026 | OMS earned **OpenAI Select Partner** status; approved public wording and badge-use contexts are provided | Issuer-originated partner communication |
@@ -105,7 +104,7 @@ It does not automatically establish:
 OMS IT uses the following evidence hierarchy for public claims:
 
 1. **OpenAI-controlled public source** — public partner directory/profile or another official OpenAI-hosted public record where applicable.
-2. **OpenAI-controlled authenticated source** — Partner Portal records on `partners.openai.com`.
+2. **OpenAI-controlled authenticated source** — Privately retained authenticated partner records.
 3. **OpenAI-originated documentary evidence** — validation letters, Partner Network emails, Partner Marketing emails, or approved communications.
 4. **OMS IT public evidence repository** — public-safe records, evidence index, dates, and claim boundaries.
 5. **OMS IT website/public communications** — secondary organization-controlled references.
@@ -114,7 +113,7 @@ This ordering is intentional: self-published claims are never presented as stron
 
 ## Due diligence and issuer verification
 
-The original 6 October 2026 validation letter is retained by OMS IT and carries an issuer confidentiality marking. The original 30 September 2026 confirmation email and issuer-provided promotional badge files are also retained. Request a permitted verification method through the corporate contact below; the public summaries are not an independent issuer directory. OMS IT will not remove confidentiality markings or publish private portal credentials.
+The original 6 October 2026 validation letter is retained by OMS IT and carries an issuer confidentiality marking. The original 30 September 2026 confirmation email and issuer-provided promotional badge files are also retained. Request a permitted verification method through [OMS IT’s official contact page](https://omsitbd.com/contact); the public summaries are not an independent issuer directory. OMS IT will not remove confidentiality markings or publish private portal credentials.
 
 ## Organization identity
 
