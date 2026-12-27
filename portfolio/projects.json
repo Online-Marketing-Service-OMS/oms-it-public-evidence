@@ -538,7 +538,7 @@
     {
       "name": "Nexus ShopMate",
       "category": "Commerce, business & finance",
-      "description": "Retail AI assistant demo with customer counter, inventory, cash and credit approval, owner dashboard, and receipt printing; future payment/robot integration.",
+      "description": "Retail AI assistant prototype with fictional stock, customer counter, credit approval and receipt workflow; a separate reliability lab uses a local classifier and Future AGI SDK.",
       "status": "public_prototype",
       "display_stage": "Public prototype",
       "public_reference": "https://nexus-voicedesk-oms.onrender.com/shop",
@@ -547,6 +547,21 @@
           "label": "Open demo",
           "url": "https://nexus-voicedesk-oms.onrender.com/shop",
           "type": "demo"
+        },
+        {
+          "label": "Reliability lab",
+          "url": "https://nexus-voicedesk-oms.onrender.com/reliability",
+          "type": "demo"
+        },
+        {
+          "label": "Public evaluation source",
+          "url": "https://github.com/oms-organization/nexus-voicedesk/tree/main/future_agi_demo",
+          "type": "evidence"
+        },
+        {
+          "label": "Presentation PDF",
+          "url": "https://github.com/oms-organization/nexus-voicedesk/blob/main/future_agi_demo/Nexus-ShopMate-Presentation.pdf",
+          "type": "evidence"
         }
       ]
     },
