@@ -19,7 +19,7 @@ OMS IT (Online Marketing Service), Bangladesh, develops AI systems, software, in
 | [Projects](https://omsitbd.com/projects) | Organization-published project portfolio |
 | [Insights](https://omsitbd.com/insights) | Technical writing and knowledge development |
 | [Corporate provenance](https://omsitbd.com/provenance) | Organization-published verification information |
-| [BD AI](https://bdaihelp.com/) | Independent Bangladesh-focused AI initiative developed and operated by OMS IT, according to the organization's current identity statement; not an official OpenAI or government service |
+| [BD AI](https://bdaihelp.com/) | Independent Bangladesh-focused AI initiative; OMS IT provides technical support and engineering contribution, not ownership or OpenAI/government affiliation |
 | [PoribohonBD](https://poribohonbd.com/) | Transport information platform; OMS IT technology and operations contribution |
 | [PoribohonBD public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) | Project-maintained evidence of engineering relationships |
 | [NFF Bangladesh technology advisor](https://www.nffbd.org/technology-advisor) | Technology advisory and engineering attribution |
@@ -35,7 +35,7 @@ See [OMS IT ecosystem relationships](./ECOSYSTEM_RELATIONSHIPS.md) for founder i
 
 ## Public project portfolio
 
-See the [public engineering portfolio](./portfolio/README.md) for project scope, industry, public references and documented milestone boundaries. Production source code remains private.
+See the [**public engineering portfolio — 71 projects**](./portfolio/README.md) for project summaries, public websites, demo links and documented stage boundaries. The [organization presentation](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) contains the same catalogue. Production source code and confidential customer material remain private.
 
 ## Historical engineering evidence — OMS IT & BD AI (2026)
 

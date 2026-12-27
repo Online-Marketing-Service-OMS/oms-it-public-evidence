@@ -2,135 +2,708 @@
   "schema_version": 1,
   "publisher": "OMS IT (Online Marketing Service)",
   "website": "https://omsitbd.com/",
-  "reviewed_on": "2026-12-07",
-  "scope": "Organization-maintained discovery catalog; development labels are not live deployment, customer acceptance, or independent verification. No private code or confidential project details.",
+  "reviewed_on": "2026-12-27",
+  "scope": "Public-safe discovery catalogue. No private source, credentials, or confidential details. Status labels distinguish public websites, demos, internal work and concepts.",
   "projects": [
     {
-      "name": "OMS IT Corporate Platform",
-      "category": "Corporate technology",
-      "description": "Corporate identity, technology services, portfolio and evidence",
-      "status": "source_updates_merged",
-      "public_reference": "https://omsitbd.com/"
+      "name": "SAHAY",
+      "category": "AI & automation",
+      "description": "Personal and business AI assistant vision for voice, tasks, learning, reminders and permission-based workflows.",
+      "status": "development",
+      "display_stage": "Development",
+      "links": []
     },
     {
-      "name": "Institute of AI Technology (IAT)",
-      "category": "Professional education",
-      "description": "Institute of AI Technology (IAT) — Learn AI. Go Beyond. An educational initiative of OMS IT focused on practical AI upskilling and reskilling for working professionals; planned January 2027 launch.",
+      "name": "Workora AI",
+      "category": "AI & automation",
+      "description": "A marketplace concept for discovering and coordinating AI-assisted work.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Developer AI",
+      "category": "AI & automation",
+      "description": "An engineering assistant concept for software development workflows.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS AI Nexus",
+      "category": "AI & automation",
+      "description": "AI workspace for tools, agents and business workflows; public site describes the ecosystem.",
+      "status": "public_website",
+      "display_stage": "Public website",
+      "public_reference": "https://www.omsnexus.app/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://www.omsnexus.app/",
+          "type": "website"
+        },
+        {
+          "label": "Provenance",
+          "url": "https://omsitbd.com/provenance",
+          "type": "evidence"
+        }
+      ]
+    },
+    {
+      "name": "Core Memory",
+      "category": "AI & automation",
+      "description": "A knowledge and context layer for finding and reusing project information.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Core Agent",
+      "category": "AI & automation",
+      "description": "An agent foundation for permissioned task execution and workflows.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS AI Foundry",
+      "category": "AI & automation",
+      "description": "A workspace for building and operating AI-assisted workflows.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "ServiceFlow AI OS",
+      "category": "AI & automation",
+      "description": "A workflow concept for organizing service requests and follow-up.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS CORE / Doc Canvas AI",
+      "category": "AI & automation",
+      "description": "A document-centered workspace for creating and organizing knowledge.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "My Project Builder",
+      "category": "AI & automation",
+      "description": "A guided workspace for planning and building digital projects.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Website Checker Atlas",
+      "category": "Research, intelligence & security",
+      "description": "Website and organization intelligence, technical checks, public reputation and security review.",
+      "status": "public_design_preview",
+      "display_stage": "Public design preview",
+      "public_reference": "https://atlas-report-app-review.onrender.com/",
+      "links": [
+        {
+          "label": "Design preview",
+          "url": "https://atlas-report-app-review.onrender.com/",
+          "type": "demo"
+        }
+      ]
+    },
+    {
+      "name": "OMS Search Intelligence",
+      "category": "Research, intelligence & security",
+      "description": "Search and research tooling for organizing and reviewing information.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Visual Doc Core",
+      "category": "Research, intelligence & security",
+      "description": "A document workspace for reading and organizing scanned or image-based material.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Atlas 360",
+      "category": "Research, intelligence & security",
+      "description": "An intelligence dashboard concept for organizing assessment and research signals.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Truth Seeker",
+      "category": "Research, intelligence & security",
+      "description": "A media research concept for reviewing and documenting claims.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus CyberAxis",
+      "category": "Research, intelligence & security",
+      "description": "A defensive cybersecurity platform concept for visibility and review.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus Health & Science",
+      "category": "Research, intelligence & security",
+      "description": "A health and science learning and research platform concept.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus TechForge Global",
+      "category": "Research, intelligence & security",
+      "description": "An industrial technology platform for engineering education and project discovery.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "BD AI",
+      "category": "Public services, education & media",
+      "description": "Independent Bangladesh-focused AI guidance and education initiative; OMS IT provides technical support, not ownership or government/OpenAI affiliation.",
+      "status": "public_website_opening_preparation",
+      "display_stage": "Public website · opening preparation",
+      "public_reference": "https://bdaihelp.com/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://bdaihelp.com/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "name": "IAT Bangladesh",
+      "category": "Public services, education & media",
+      "description": "Institute of AI Technology: AI skills learning pathways and professional education initiative.",
       "status": "launch_preparation",
-      "public_reference": "https://omsitbd.com/iat"
-    },
-    {
-      "name": "BD AI — Bangladesh AI Help Desk & Mission",
-      "category": "AI knowledge and literacy",
-      "description": "Independent AI-assisted information and learning initiative",
-      "status": "ongoing_engineering",
-      "public_reference": "https://bdaihelp.com/"
-    },
-    {
-      "name": "OMS API & SaaS Marketplace",
-      "category": "Developer infrastructure",
-      "description": "API catalog, software services and subscription platform development",
-      "status": "ongoing_engineering"
-    },
-    {
-      "name": "Desher Alo — Bangla News Portal",
-      "category": "Digital media and publishing",
-      "description": "Bangla news publishing platform engineering and editorial workflow development",
-      "status": "development_project"
-    },
-    {
-      "name": "Desher Alo AI Media OS",
-      "category": "Media automation",
-      "description": "AI-assisted newsroom and digital media operations platform engineering",
-      "status": "development_project"
-    },
-    {
-      "name": "PoribohonBD",
-      "category": "Transport technology",
-      "description": "Transport information and journey discovery",
-      "status": "public_reference",
-      "public_reference": "https://poribohonbd.com/"
+      "display_stage": "Launch preparation",
+      "links": []
     },
     {
       "name": "CitizenBD",
-      "category": "Citizen-service technology",
-      "description": "Citizen information and service navigation; independent of government authorities",
-      "status": "ongoing_engineering",
-      "public_reference": "https://citizenbd.net/"
+      "category": "Public services, education & media",
+      "description": "Independent citizen-service guidance and application assistance; OMS IT contributes engineering, not government issuance or ownership.",
+      "status": "public_website_independent",
+      "display_stage": "Public website · independent",
+      "public_reference": "https://citizenbd.net/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://citizenbd.net/",
+          "type": "website"
+        }
+      ]
     },
     {
-      "name": "OMS Nexus",
-      "category": "Digital platform engineering",
-      "description": "AI and software ecosystem",
-      "status": "ongoing_engineering",
-      "public_reference": "https://omsnexus.app/"
+      "name": "PoribohonBD",
+      "category": "Public services, education & media",
+      "description": "Pathchitra transport information, journey planning and safety; real-time feeds and ticketing remain pending.",
+      "status": "public_website",
+      "display_stage": "Public website",
+      "public_reference": "https://poribohonbd.com/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://poribohonbd.com/",
+          "type": "website"
+        },
+        {
+          "label": "Public evidence",
+          "url": "https://github.com/oms-organization/poribohon-bd-public-evidence",
+          "type": "evidence"
+        }
+      ]
     },
     {
-      "name": "SAHAY",
-      "category": "Digital assistance platform",
-      "description": "Application and backend integration engineering",
-      "status": "ongoing_engineering"
+      "name": "NFF Bangladesh",
+      "category": "Public services, education & media",
+      "description": "Independent freelancer learning, membership and support initiative; OMS IT technology advisory attribution only.",
+      "status": "public_technology_attribution",
+      "display_stage": "Public technology attribution",
+      "public_reference": "https://www.nffbd.org/technology-advisor",
+      "links": [
+        {
+          "label": "Attribution",
+          "url": "https://www.nffbd.org/technology-advisor",
+          "type": "evidence"
+        }
+      ]
     },
     {
-      "name": "OMS IT AI Book Series",
-      "category": "Technical publishing",
-      "description": "AI education and technical learning materials",
-      "status": "editorial_development"
+      "name": "BanglaGPT",
+      "category": "Public services, education & media",
+      "description": "A Bangla-first conversational AI initiative.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
     },
     {
-      "name": "Nexus Remote",
-      "category": "Device-control interface",
-      "description": "Universal remote application research and development",
-      "status": "development_project"
+      "name": "OMS EduQuest / Educational Learning Game",
+      "category": "Public services, education & media",
+      "description": "Game-based learning and measurable secondary-school learning activities.",
+      "status": "prototype_development",
+      "display_stage": "Prototype development",
+      "links": []
     },
     {
-      "name": "BoroBazar",
-      "category": "E-commerce",
-      "description": "Online commerce and administration platform development",
-      "status": "development_project"
+      "name": "Bangla Jobs",
+      "category": "Public services, education & media",
+      "description": "A Bangla-friendly job discovery and recruitment concept.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
     },
     {
-      "name": "Beauty AI",
-      "category": "Applied AI",
-      "description": "Beauty-oriented application interface and analysis workflow development",
-      "status": "development_project"
+      "name": "Desher Alo",
+      "category": "Public services, education & media",
+      "description": "Bangla news publishing platform and editorial workflow engineering.",
+      "status": "development",
+      "display_stage": "Development",
+      "public_reference": "https://omsitbd.com/case-studies",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://omsitbd.com/case-studies",
+          "type": "evidence"
+        }
+      ]
     },
     {
-      "name": "OMS Search Intelligence Platform",
-      "category": "Search and information engineering",
-      "description": "Search intelligence research and development",
-      "status": "research_and_development"
+      "name": "OMS IT AI Training & Book Series",
+      "category": "Public services, education & media",
+      "description": "Practical AI guides and technical reference publications.",
+      "status": "editorial_development",
+      "display_stage": "Editorial development",
+      "links": []
     },
     {
-      "name": "Secondary Learning Game",
-      "category": "Educational technology",
-      "description": "Game-based secondary learning and assessment concept",
-      "status": "development_project"
-    },
-    {
-      "name": "Nexora Financial OS",
-      "category": "Financial technology research",
-      "description": "Financial software architecture and integration research",
-      "status": "research_and_development"
-    },
-    {
-      "name": "BanglaMail AI",
-      "category": "Communication software",
-      "description": "Digital communication and email platform engineering",
-      "status": "development_project"
-    },
-    {
-      "name": "OMS CommerceOS",
-      "category": "Business software",
-      "description": "Commerce operations and business management platform engineering",
-      "status": "development_project"
+      "name": "Bengal AI Mission Desk",
+      "category": "Public services, education & media",
+      "description": "A proposed help desk for Bangla-first AI adoption and support.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
     },
     {
       "name": "TypingMasterBD",
-      "category": "Digital publishing",
-      "description": "Web publishing, content management and search discovery",
+      "category": "Public services, education & media",
+      "description": "Digital publishing and learning tools with content-management and search discovery features.",
       "status": "public_reference",
-      "public_reference": "https://typingmasterbd.com/"
+      "display_stage": "Public reference",
+      "public_reference": "https://typingmasterbd.com/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://typingmasterbd.com/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "name": "CommerceOS",
+      "category": "Commerce, business & finance",
+      "description": "Retail and commerce operations software for storefront, product and business workflows.",
+      "status": "development",
+      "display_stage": "Development",
+      "links": []
+    },
+    {
+      "name": "Dhaka Commerce",
+      "category": "Commerce, business & finance",
+      "description": "A digital commerce platform concept for retailers in Dhaka.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Business Hub Connect",
+      "category": "Commerce, business & finance",
+      "description": "A collaboration concept for connecting business opportunities and teams.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS Nexus Enterprise OS / Business Desk",
+      "category": "Commerce, business & finance",
+      "description": "Private internal office workspace for CRM, developer/QA, support, proposals, documents, calendar and scoped operations.",
+      "status": "internal_engineering_pilot",
+      "display_stage": "Internal engineering pilot",
+      "links": []
+    },
+    {
+      "name": "BiliPay",
+      "category": "Commerce, business & finance",
+      "description": "A payments software concept. This entry does not offer payment processing.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexora Financial",
+      "category": "Commerce, business & finance",
+      "description": "A finance software concept. Its relationship to Nexus Financial Global is under review.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "BanglaPay Gateway",
+      "category": "Commerce, business & finance",
+      "description": "A payments integration concept. No live gateway or provider approval is claimed.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus Financial Global",
+      "category": "Commerce, business & finance",
+      "description": "A financial education and research initiative. Its relationship to Nexora Financial is under review.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS API & SaaS Marketplace",
+      "category": "Web, cloud & infrastructure",
+      "description": "Developer API catalog, integrations and metered service platform.",
+      "status": "development",
+      "display_stage": "Development",
+      "links": []
+    },
+    {
+      "name": "OMS Demo Hub",
+      "category": "Web, cloud & infrastructure",
+      "description": "A gallery concept for demonstrating website designs and patterns.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS SoftCore",
+      "category": "Web, cloud & infrastructure",
+      "description": "A reusable foundation for building software services and APIs.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Vision IT",
+      "category": "Web, cloud & infrastructure",
+      "description": "A digital-platform portfolio entry. Public scope and affiliation have not been confirmed.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS IT Corporate Platform",
+      "category": "Web, cloud & infrastructure",
+      "description": "OMS IT’s corporate website, technology portfolio and public verification material.",
+      "status": "public_website",
+      "display_stage": "Public website",
+      "public_reference": "https://omsitbd.com/",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://omsitbd.com/",
+          "type": "website"
+        },
+        {
+          "label": "Project page",
+          "url": "https://omsitbd.com/projects",
+          "type": "evidence"
+        }
+      ]
+    },
+    {
+      "name": "OMS TechDrive",
+      "category": "Web, cloud & infrastructure",
+      "description": "A business technology project; public product scope needs verification.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMS Infra Command",
+      "category": "Web, cloud & infrastructure",
+      "description": "An infrastructure operations concept for managing system health and work queues.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Personal Portfolio Websites",
+      "category": "Web, cloud & infrastructure",
+      "description": "Design and development of portfolio websites. Individual client names and files are not included.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Your Website Hub",
+      "category": "Web, cloud & infrastructure",
+      "description": "A guided website creation and management concept.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "OMNEXA HOST",
+      "category": "Web, cloud & infrastructure",
+      "description": "A domains, hosting and cloud-services concept.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Bethi Gallery",
+      "category": "Apps, design & communications",
+      "description": "A visual gallery concept for showcasing creative work.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "BanglaMail / Nexora IdentY",
+      "category": "Apps, design & communications",
+      "description": "A communications workspace concept; final public branding is under review.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexora Social",
+      "category": "Apps, design & communications",
+      "description": "A workspace concept for authorized social media and agency operations.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus Remote",
+      "category": "Apps, design & communications",
+      "description": "A unified remote-control app concept for supported devices.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "KothaLikhi",
+      "category": "Apps, design & communications",
+      "description": "A Bangla and English typing and keyboard initiative with voice input as a design goal.",
+      "status": "development_concept",
+      "display_stage": "Development / concept",
+      "links": []
+    },
+    {
+      "name": "Nexus Store",
+      "category": "Apps, design & communications",
+      "description": "Application marketplace prototype for discovery, publishing and software distribution.",
+      "status": "development_prototype",
+      "display_stage": "Development prototype",
+      "links": []
+    },
+    {
+      "name": "Nexus VoiceDesk",
+      "category": "AI & automation",
+      "description": "Bangla-first merchant voice receptionist; public text/optional browser speech prototype with Twilio ConversationRelay integration code; real phone testing pending.",
+      "status": "public_prototype",
+      "display_stage": "Public prototype",
+      "public_reference": "https://nexus-voicedesk-oms.onrender.com/",
+      "links": [
+        {
+          "label": "Open demo",
+          "url": "https://nexus-voicedesk-oms.onrender.com/",
+          "type": "demo"
+        },
+        {
+          "label": "Public GitHub",
+          "url": "https://github.com/oms-organization/nexus-voicedesk",
+          "type": "evidence"
+        }
+      ]
+    },
+    {
+      "name": "Nexus ShopMate",
+      "category": "Commerce, business & finance",
+      "description": "Retail AI assistant demo with customer counter, inventory, cash and credit approval, owner dashboard, and receipt printing; future payment/robot integration.",
+      "status": "public_prototype",
+      "display_stage": "Public prototype",
+      "public_reference": "https://nexus-voicedesk-oms.onrender.com/shop",
+      "links": [
+        {
+          "label": "Open demo",
+          "url": "https://nexus-voicedesk-oms.onrender.com/shop",
+          "type": "demo"
+        }
+      ]
+    },
+    {
+      "name": "OMS CivicBridge",
+      "category": "Public services, education & media",
+      "description": "Public-service navigator for Bangladesh with source-linked guidance and agent-readable discovery manifest; model and submission testing pending.",
+      "status": "public_prototype",
+      "display_stage": "Public prototype",
+      "public_reference": "https://civicbridge-local.pages.dev/",
+      "links": [
+        {
+          "label": "Open demo",
+          "url": "https://civicbridge-local.pages.dev/",
+          "type": "demo"
+        }
+      ]
+    },
+    {
+      "name": "Nexus Global Help",
+      "category": "Public services, education & media",
+      "description": "Multilingual digital assistance and human-support platform; public preview, backend and feature readiness not asserted.",
+      "status": "public_preview",
+      "display_stage": "Public preview",
+      "public_reference": "https://nexus-global-help.pages.dev/",
+      "links": [
+        {
+          "label": "Open preview",
+          "url": "https://nexus-global-help.pages.dev/",
+          "type": "demo"
+        }
+      ]
+    },
+    {
+      "name": "Nexus Research Intelligence",
+      "category": "Research, intelligence & security",
+      "description": "Research workspace for finding, organizing and reviewing knowledge resources.",
+      "status": "public_preview",
+      "display_stage": "Public preview",
+      "public_reference": "https://research.omsdemo.tech/",
+      "links": [
+        {
+          "label": "Open preview",
+          "url": "https://research.omsdemo.tech/",
+          "type": "demo"
+        }
+      ]
+    },
+    {
+      "name": "NexusViya",
+      "category": "Apps, design & communications",
+      "description": "Permission-based audio/video calling, messaging and business collaboration PWA; controlled pilot, commercial access pending.",
+      "status": "controlled_pilot",
+      "display_stage": "Controlled pilot",
+      "links": []
+    },
+    {
+      "name": "Nexus Web",
+      "category": "Apps, design & communications",
+      "description": "Browser engineering prototype focused on navigation, permissions and developer tools; integrated product direction with Nexus Store.",
+      "status": "development_prototype",
+      "display_stage": "Development prototype",
+      "links": []
+    },
+    {
+      "name": "OMS CommerceOS-AI",
+      "category": "Commerce, business & finance",
+      "description": "AI-assisted e-commerce operations platform covering catalog, orders, marketing, support, delivery and reporting.",
+      "status": "development_prototype",
+      "display_stage": "Development prototype",
+      "links": []
+    },
+    {
+      "name": "RM GLOW",
+      "category": "Commerce, business & finance",
+      "description": "Cosmetics retail storefront and commerce operations pilot; database and hosted acceptance pending.",
+      "status": "development_prototype",
+      "display_stage": "Development prototype",
+      "links": []
+    },
+    {
+      "name": "FinSentra",
+      "category": "Research, intelligence & security",
+      "description": "Defensive financial-sector cybersecurity pilot focused on risk visibility, monitoring, and governed integration; not a banking or payments service.",
+      "status": "pilot_design",
+      "display_stage": "Pilot design",
+      "links": []
+    },
+    {
+      "name": "Nexus Cloudora / EmuCloud",
+      "category": "Web, cloud & infrastructure",
+      "description": "Remote Android app-testing and device QA pilot; cloud-device infrastructure not yet validated.",
+      "status": "pilot_design",
+      "display_stage": "Pilot design",
+      "links": []
+    },
+    {
+      "name": "BMMIS",
+      "category": "Commerce, business & finance",
+      "description": "Business Management & Monitoring Information System for internal operations, HR, finance and reporting.",
+      "status": "internal_use_oms_it_case_study",
+      "display_stage": "Internal use · OMS IT case study",
+      "public_reference": "https://omsitbd.com/case-studies",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://omsitbd.com/case-studies",
+          "type": "evidence"
+        }
+      ]
+    },
+    {
+      "name": "Desher Alo AI Media OS",
+      "category": "Public services, education & media",
+      "description": "Assistive newsroom workflow, staged review and human-controlled editorial publication.",
+      "status": "development",
+      "display_stage": "Development",
+      "public_reference": "https://omsitbd.com/case-studies",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://omsitbd.com/case-studies",
+          "type": "evidence"
+        }
+      ]
+    },
+    {
+      "name": "BoroBazar",
+      "category": "Commerce, business & finance",
+      "description": "E-commerce storefront, catalog and administration interfaces.",
+      "status": "development_prototype",
+      "display_stage": "Development prototype",
+      "links": []
+    },
+    {
+      "name": "Beauty AI",
+      "category": "AI & automation",
+      "description": "Beauty-oriented applied AI interface and analysis workflow research.",
+      "status": "development",
+      "display_stage": "Development",
+      "links": []
+    },
+    {
+      "name": "OMS Ultra Studio Pro",
+      "category": "Apps, design & communications",
+      "description": "Studio management and editing workflow concept for creative teams.",
+      "status": "development",
+      "display_stage": "Development",
+      "links": []
+    },
+    {
+      "name": "Nexus AI Factory",
+      "category": "AI & automation",
+      "description": "Internal engineering and technology service coordination concept, designed around project and support workflows.",
+      "status": "internal_concept",
+      "display_stage": "Internal concept",
+      "links": []
     }
   ]
 }
