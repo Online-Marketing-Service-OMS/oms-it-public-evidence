@@ -121,7 +121,7 @@ The original 6 October 2026 validation letter is retained by OMS IT and carries 
 - **Organization:** Online Marketing Service (OMS IT™)
 - **Public name:** OMS IT
 - **Founder & CEO:** [MD Mahadi Hassan](https://omsitbd.com/identity)
-- **Organization-published founding year:** 2016
+- **Published history:** Digital-services work began in 2016; the [corporate founder timeline](https://omsitbd.com/about) records OMS IT’s foundation in 2019. This is not a statement of legal registration date.
 - **Office (published corporate contact):** Rampura Mohanogor Project, Road-05, House-74, Block-C, Dhaka-1219, Bangladesh
 - **Phone:** +8801977400400 / +8801946700700
 - **Public corporate GitHub:** https://github.com/Online-Marketing-Service-OMS
