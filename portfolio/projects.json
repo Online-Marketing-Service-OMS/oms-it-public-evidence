@@ -719,6 +719,21 @@
       "status": "internal_concept",
       "display_stage": "Internal concept",
       "links": []
+    },
+    {
+      "name": "OMS TenderLens",
+      "category": "Commerce, business & finance",
+      "description": "Browser-based tender and opportunity readiness prototype with traceable evidence checks, local category classification and downloadable review reports; not an authoritative eligibility checker.",
+      "status": "development_prototype",
+      "display_stage": "Public source prototype · hosted demo pending",
+      "public_reference": "https://github.com/oms-organization/oms-tenderlens",
+      "links": [
+        {
+          "label": "Public source",
+          "url": "https://github.com/oms-organization/oms-tenderlens",
+          "type": "evidence"
+        }
+      ]
     }
   ]
 }

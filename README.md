@@ -46,7 +46,7 @@ The founder Facebook profile is explicitly personal. Other personal social profi
 
 ## Public project portfolio
 
-See the [**public engineering portfolio — 71 projects**](./portfolio/README.md) for project summaries, public websites, demo links and documented stage boundaries. The [organization presentation](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) contains the same catalogue. Production source code and confidential customer material remain private.
+See the [**public engineering portfolio — 72 projects**](./portfolio/README.md) for project summaries, public websites, demo links and documented stage boundaries. The [organization presentation](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) contains the same catalogue. Production source code and confidential customer material remain private.
 
 ## Historical engineering evidence — OMS IT & BD AI (2026)
 

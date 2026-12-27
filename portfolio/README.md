@@ -2,11 +2,11 @@
 
 # OMS IT — Global Project Portfolio
 
-**71 public project profiles · 6 engineering categories · 16 projects with public references**
+**72 public project profiles · 6 engineering categories · 17 projects with public references**
 
 From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business systems and public-service technology. This is our public presentation and discovery catalogue, not a source-code release. The list includes concepts, development, controlled pilots, public prototypes and published websites.
 
-[**Corporate website**](https://omsitbd.com/) · [**Official YouTube**](https://www.youtube.com/@OMSITOfficial) · [**Contact OMS IT**](https://omsitbd.com/contact) · [**Organization evidence**](../README.md)
+[**Corporate website**](https://omsitbd.com/) · [**Official YouTube**](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA) · [**Contact OMS IT**](https://omsitbd.com/contact) · [**Organization evidence**](../README.md)
 
 ## Featured public work & demonstrations
 
@@ -86,10 +86,11 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 | **Bengal AI Mission Desk** | A proposed help desk for Bangla-first AI adoption and support. | Development / concept | Not published |
 
 <a id="commerce-business-finance"></a>
-## Commerce, business & finance (13)
+## Commerce, business & finance (14)
 
 | Project | Short description | Current stage | Explore |
 |---|---|---|---|
+| **OMS TenderLens** | Browser-based tender and opportunity readiness prototype with traceable evidence checks, local category classification and downloadable review reports; not an authoritative eligibility checker. | Public source prototype · hosted demo pending | [Public source](https://github.com/oms-organization/oms-tenderlens) |
 | **Nexus ShopMate** | Retail AI assistant prototype with fictional stock, customer counter, credit approval and receipt workflow; a separate reliability lab uses a local classifier and Future AGI SDK. | Public prototype | [Shop demo](https://nexus-voicedesk-oms.onrender.com/shop) · [Reliability lab](https://nexus-voicedesk-oms.onrender.com/reliability) · [Presentation](https://github.com/oms-organization/nexus-voicedesk/blob/main/future_agi_demo/Nexus-ShopMate-Presentation.pdf) |
 | **BMMIS** | Business Management & Monitoring Information System for internal operations, HR, finance and reporting. | Internal use · OMS IT case study | [Case study](https://omsitbd.com/case-studies) |
 | **CommerceOS** | Retail and commerce operations software for storefront, product and business workflows. | Development | Not published |
