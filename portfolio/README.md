@@ -20,8 +20,8 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 | **Website Checker Atlas** | Website and organization intelligence, technical checks, public reputation and security review. | Public design preview | [Design preview](https://atlas-report-app-review.onrender.com/) |
 | **OMS AI Nexus** | AI workspace for tools, agents and business workflows; public site describes the ecosystem. | Public website | [Website](https://www.omsnexus.app/) · [Provenance](https://omsitbd.com/provenance) |
 | **PoribohonBD** | Pathchitra transport information, journey planning and safety; real-time feeds and ticketing remain pending. | Public website | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
-| **BD AI** | Independent Bangladesh-focused AI guidance and education initiative; OMS IT provides technical support, not ownership or government/OpenAI affiliation. | Public website · opening preparation | [Website](https://bdaihelp.com/) |
-| **OMS IT Corporate Platform** | OMS IT’s corporate website, technology portfolio and public verification material. | Public website | [Website](https://omsitbd.com/) · [Project page](https://omsitbd.com/projects) |
+| **BD AI** | Independent Bangladesh-focused AI guidance and education initiative; OMS IT provides technical support, not ownership or government/OpenAI affiliation. | Public website · opening preparation | [Website](https://bdaihelp.com/) · [AI Governance](https://bdaihelp.com/learn/ai-governance) · [AI Strategy](https://bdaihelp.com/learn/ai-strategy) · [AI Ethics Framework](https://bdaihelp.com/learn/ai-ethics-framework) |
+| **OMS IT Corporate Platform** | OMS IT’s corporate website, technology portfolio and public verification material. | Public website | [Website](https://omsitbd.com/) · [Project page](https://omsitbd.com/projects) · [AI Governance](https://omsitbd.com/ai-governance) · [AI Strategy](https://omsitbd.com/ai-strategy) · [AI Ethics Framework](https://omsitbd.com/ai-ethics-framework) |
 
 **Try prototypes:** free-hosted demos may take time to wake. A working demo is not a deployed customer service. VoiceDesk phone and model testing remain pending; ShopMate uses fictional data and does not process real payments.
 
@@ -69,7 +69,7 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 
 | Project | Short description | Current stage | Explore |
 |---|---|---|---|
-| **BD AI** | Independent Bangladesh-focused AI guidance and education initiative; OMS IT provides technical support, not ownership or government/OpenAI affiliation. | Public website · opening preparation | [Website](https://bdaihelp.com/) |
+| **BD AI** | Independent Bangladesh-focused AI guidance and education initiative; OMS IT provides technical support, not ownership or government/OpenAI affiliation. | Public website · opening preparation | [Website](https://bdaihelp.com/) · [AI Governance](https://bdaihelp.com/learn/ai-governance) · [AI Strategy](https://bdaihelp.com/learn/ai-strategy) · [AI Ethics Framework](https://bdaihelp.com/learn/ai-ethics-framework) |
 | **CitizenBD** | Independent citizen-service guidance and application assistance; OMS IT contributes engineering, not government issuance or ownership. | Public website · independent | [Website](https://citizenbd.net/) |
 | **PoribohonBD** | Pathchitra transport information, journey planning and safety; real-time feeds and ticketing remain pending. | Public website | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
 | **NFF Bangladesh** | Independent freelancer learning, membership and support initiative; OMS IT technology advisory attribution only. | Public technology attribution | [Attribution](https://www.nffbd.org/technology-advisor) |
@@ -110,7 +110,7 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 
 | Project | Short description | Current stage | Explore |
 |---|---|---|---|
-| **OMS IT Corporate Platform** | OMS IT’s corporate website, technology portfolio and public verification material. | Public website | [Website](https://omsitbd.com/) · [Project page](https://omsitbd.com/projects) |
+| **OMS IT Corporate Platform** | OMS IT’s corporate website, technology portfolio and public verification material. | Public website | [Website](https://omsitbd.com/) · [Project page](https://omsitbd.com/projects) · [AI Governance](https://omsitbd.com/ai-governance) · [AI Strategy](https://omsitbd.com/ai-strategy) · [AI Ethics Framework](https://omsitbd.com/ai-ethics-framework) |
 | **OMS API & SaaS Marketplace** | Developer API catalog, integrations and metered service platform. | Development | Not published |
 | **OMS Demo Hub** | A gallery concept for demonstrating website designs and patterns. | Development / concept | Not published |
 | **OMS SoftCore** | A reusable foundation for building software services and APIs. | Development / concept | Not published |

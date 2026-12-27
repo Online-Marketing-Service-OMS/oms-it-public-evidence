@@ -180,6 +180,21 @@
           "label": "Website",
           "url": "https://bdaihelp.com/",
           "type": "website"
+        },
+        {
+          "label": "AI Governance",
+          "url": "https://bdaihelp.com/learn/ai-governance",
+          "type": "evidence"
+        },
+        {
+          "label": "AI Strategy",
+          "url": "https://bdaihelp.com/learn/ai-strategy",
+          "type": "evidence"
+        },
+        {
+          "label": "AI Ethics Framework",
+          "url": "https://bdaihelp.com/learn/ai-ethics-framework",
+          "type": "evidence"
         }
       ]
     },
@@ -423,6 +438,21 @@
         {
           "label": "Project page",
           "url": "https://omsitbd.com/projects",
+          "type": "evidence"
+        },
+        {
+          "label": "AI Governance",
+          "url": "https://omsitbd.com/ai-governance",
+          "type": "evidence"
+        },
+        {
+          "label": "AI Strategy",
+          "url": "https://omsitbd.com/ai-strategy",
+          "type": "evidence"
+        },
+        {
+          "label": "AI Ethics Framework",
+          "url": "https://omsitbd.com/ai-ethics-framework",
           "type": "evidence"
         }
       ]
