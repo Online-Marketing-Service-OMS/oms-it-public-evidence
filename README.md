@@ -33,6 +33,16 @@ Project links are discovery references, not confirmation that every feature is d
 
 See [OMS IT ecosystem relationships](./ECOSYSTEM_RELATIONSHIPS.md) for founder identity, BD AI historical provenance, IAT and the November 2026 education communication summary.
 
+## Official contact and social channels
+
+- [OMS IT corporate website](https://omsitbd.com/)
+- [OMS IT public GitHub organization](https://github.com/Online-Marketing-Service-OMS)
+- [OMS IT official YouTube channel](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA)
+- [OMS IT office WhatsApp](https://wa.me/8801977400400)
+- [MD Mahadi Hassan — founder Facebook (personal profile)](https://www.facebook.com/Mahadi.Verifiedofc)
+
+The founder Facebook profile is explicitly personal. Other personal social profiles are not the corporate channels. Additional company accounts will be listed after the organization confirms their official URLs. Each distinct initiative retains its own public identity and channels.
+
 ## Public project portfolio
 
 See the [**public engineering portfolio — 71 projects**](./portfolio/README.md) for project summaries, public websites, demo links and documented stage boundaries. The [organization presentation](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) contains the same catalogue. Production source code and confidential customer material remain private.
