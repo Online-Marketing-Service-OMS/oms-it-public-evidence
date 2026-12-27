@@ -37,6 +37,7 @@ See [OMS IT ecosystem relationships](./ECOSYSTEM_RELATIONSHIPS.md) for founder i
 
 - [OMS IT corporate website](https://omsitbd.com/)
 - [OMS IT public GitHub organization](https://github.com/Online-Marketing-Service-OMS)
+- [OMS IT official Facebook page](https://www.facebook.com/trusted.oneline.marketing)
 - [OMS IT official YouTube channel](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA)
 - [OMS IT office WhatsApp](https://wa.me/8801977400400)
 - [MD Mahadi Hassan — founder Facebook (personal profile)](https://www.facebook.com/Mahadi.Verifiedofc)
