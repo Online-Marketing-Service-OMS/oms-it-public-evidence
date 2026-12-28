@@ -2,7 +2,7 @@
 
 # OMS IT — Global Project Portfolio
 
-**72 public project profiles · 6 engineering categories · 17 projects with public references**
+**72 public project profiles · 6 engineering categories · 18 projects with public references**
 
 From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business systems and public-service technology. This is our public presentation and discovery catalogue, not a source-code release. The list includes concepts, development, controlled pilots, public prototypes and published websites.
 
@@ -79,7 +79,7 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 | **Nexus Global Help** | Multilingual digital assistance and human-support platform; public preview, backend and feature readiness not asserted. | Public preview | [Open preview](https://nexus-global-help.pages.dev/) |
 | **Desher Alo AI Media OS** | Assistive newsroom workflow, staged review and human-controlled editorial publication. | Development | [Case study](https://omsitbd.com/case-studies) |
 | **IAT Bangladesh** | Institute of AI Technology: AI skills learning pathways and professional education initiative. | Launch preparation | Not published |
-| **BanglaGPT** | A Bangla-first conversational AI initiative. | Development / concept | Not published |
+| **BanglaGPT** | Bangla-first intelligence workspace with a free-access objective; original product restoration and usage-limit acceptance pending. | In development · BD AI initiative reference | [Initiative catalogue](https://bdaihelp.com/initiatives) |
 | **OMS EduQuest / Educational Learning Game** | Game-based learning and measurable secondary-school learning activities. | Prototype development | Not published |
 | **Bangla Jobs** | A Bangla-friendly job discovery and recruitment concept. | Development / concept | Not published |
 | **OMS IT AI Training & Book Series** | Practical AI guides and technical reference publications. | Editorial development | Not published |

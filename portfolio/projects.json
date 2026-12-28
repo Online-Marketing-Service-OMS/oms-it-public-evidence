@@ -2,7 +2,7 @@
   "schema_version": 1,
   "publisher": "OMS IT (Online Marketing Service)",
   "website": "https://omsitbd.com/",
-  "reviewed_on": "2026-12-27",
+  "reviewed_on": "2026-12-28",
   "scope": "Public-safe discovery catalogue. No private source, credentials, or confidential details. Status labels distinguish public websites, demos, internal work and concepts.",
   "projects": [
     {
@@ -259,10 +259,17 @@
     {
       "name": "BanglaGPT",
       "category": "Public services, education & media",
-      "description": "A Bangla-first conversational AI initiative.",
+      "description": "Bangla-first intelligence workspace with a free-access objective; original product restoration and usage-limit acceptance pending.",
       "status": "development_concept",
-      "display_stage": "Development / concept",
-      "links": []
+      "display_stage": "In development · BD AI initiative reference",
+      "links": [
+        {
+          "label": "Initiative catalogue (not a demo)",
+          "url": "https://bdaihelp.com/initiatives",
+          "type": "evidence"
+        }
+      ],
+      "public_reference": "https://bdaihelp.com/initiatives"
     },
     {
       "name": "OMS EduQuest / Educational Learning Game",
